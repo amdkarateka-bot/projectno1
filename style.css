@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'montserrat';
+    color: white;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#cursor{
+    height: 25px;
+    width: 25px;
+    position: fixed;
+    border-radius: 50%;
+    background-color: #95C11E;
+    z-index: 99;
+}
+#cursorblur{
+    height: 400px;
+    width: 400px;
+    position: fixed;
+    border-radius: 50%;
+    background-color: #8a9f52;
+    z-index: 99;
+    filter: blur(250px);
+}
+
+#nav{
+    height: 100px;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    padding: 0 110px;
+    justify-content: flex-start;
+    gap: 40px;
+    position: fixed;
+    z-index: 99;
+}
+#nav img{
+    height: 50px;
+}
+#nav h4{
+    font-size: 17px;
+    font-weight: 700;
+}
+video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: fixed;
+    z-index: -1;
+}
+#main{
+    background-color: rgba(0, 0, 0, 0.45);
+    position: relative;
+}
+#page1{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+#page1 h1{
+    font-size: 120px;
+    font-weight: 900;
+    position: relative;
+}
+#page1 h1::before{
+   content: "Eat. Drink. Play.";
+   position: absolute;
+   color: black;
+   top: -1.5px;
+   left: -4px;
+   -webkit-text-stroke: 1px #95C11E;
+}
+#page1 h2{
+    font-size: 30px;
+    font-weight: 600;
+}
+#page1 p{
+    font-size: 20px;
+    font-weight: 400;
+    width: 50%;
+    margin-top: 15px;
+}
+#page2{
+    height: 100vh;
+    width: 100%;
+}
